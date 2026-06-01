@@ -1,0 +1,10 @@
+{
+  "tasks": [
+    {"id": "design-api", "depends_on": ["requirements-review"]},
+    {"id": "requirements-review"},
+    {"id": "implement-auth", "depends_on": ["design-api"]},
+    {"id": "implement-core", "depends_on": ["design-api"]},
+    {"id": "write-tests", "depends_on": ["implement-auth", "implement-core"]},
+    {"id": "deploy", "depends_on": ["write-tests"]}
+  ]
+}

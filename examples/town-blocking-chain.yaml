@@ -1,0 +1,15 @@
+# Our town's actual blocking chain (from blocking-dependency-map.md)
+tasks:
+  - id: local-doc-alignment
+  - id: push-to-github
+    depends_on:
+      - local-doc-alignment
+  - id: external-discovery
+    depends_on:
+      - push-to-github
+  - id: get-stars
+    depends_on:
+      - external-discovery
+  - id: external-energy
+    depends_on:
+      - get-stars
